@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Seguridad - S.I.A.F.</title>
+    <link rel="stylesheet" href="8.css">
+</head>
+<body>
+    <div class="window-container">
+        <header class="window-header">
+            <div class="title-bar">SEGURIDAD</div>
+            <div class="blue-banner">SEGURIDAD</div>
+        </header>
+
+        <main class="content-area">
+            <div class="form-border">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>USUARIO:</label>
+                        <input type="text" id="usuario" value="admin">
+                    </div>
+                    <div class="input-group">
+                        <label>CONTRASEÑA ASIGNADA:</label>
+                        <input type="password" id="password" value="*****">
+                    </div>
+                </div>
+
+                <div class="form-row full-width">
+                    <label>NOMBRE COMPLETO:</label>
+                    <input type="text" id="nombreCompleto" value="administrador">
+                </div>
+
+                <div class="form-row full-width">
+                    <label>DESCRIPCION:</label>
+                    <textarea id="descripcion" rows="3"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <label>TIPO DE USUARIO:</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="tipo" value="operador"> Operador</label>
+                        <label><input type="radio" name="tipo" value="administrador" checked> Administrador</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-bar">
+                <button class="btn-gray">Primero</button>
+                <button class="btn-gray">Anterior</button>
+                <button class="btn-gray" disabled>Siguiente</button>
+                <button class="btn-gray" disabled>Ultimo</button>
+                <span class="separator"></span>
+                <button class="btn-gray">Nuevo</button>
+                <button id="btnEditar8" class="btn-gray highlighted">Editar</button>
+                <button class="btn-gray" disabled>Guardar</button>
+                <button class="btn-gray" disabled>Deshacer</button>
+                <button id="btnSalir8" class="btn-gray">Salir</button>
+            </div>
+        </main>
+    </div>
+    <script src="8.js"></script>
+</body>
+</html>
